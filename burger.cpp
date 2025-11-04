@@ -140,7 +140,7 @@ void burger::setBun(bunType b) {
 void burger::setCheese(cheeseType ch) {
     cheese = ch;
 }
-
+// Ensures at least one patty is present; defaults to 1 if input is invalid
 void burger::setNumPatties(int patties) {
     if (patties < 1) {
         std::cout << "Invalid number of patties. Defaulting to 1.\n";

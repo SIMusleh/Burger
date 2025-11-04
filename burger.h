@@ -41,6 +41,7 @@ public:
     bunType getBun() const;
     cheeseType getCheese() const;
     bool isVegetarian() const;
+    // Returns the number of patties in the burger
     int getNumPatties() const;
     double getPrice() const;
 
